@@ -1,4 +1,3 @@
-# Prewise---Lead-Automation-Capture-Qualify-Score-Act-
 # Prewise Lead Automation: Capture, Qualify, Score, Act
 
 An agentic lead-automation workflow built in **n8n** for the Prewise AI Engineer evaluation assignment. It takes an inbound lead (Instagram-style or website-style), extracts structured details with an LLM, scores it with deterministic code, stores it in a CRM, and then either sends an approved follow-up or hands the lead to a human.

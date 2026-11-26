@@ -3,8 +3,7 @@
 An agentic lead-automation workflow built in **n8n** for the Prewise AI Engineer evaluation assignment. It takes an inbound lead (Instagram-style or website-style), extracts structured details with an LLM, scores it with deterministic code, stores it in a CRM, and then either sends an approved follow-up or hands the lead to a human.
 
 > **Status:** working core pipeline (see [Implementation status](#implementation-status) for what is done and what is not). Follow-up messages are **simulated** (logged, not sent).
-
-**Links:** Demo video: `[add link]` | Evaluation report: `[add link]` | Mini PRD: `[add link]`
+ 
 
 ---
 
